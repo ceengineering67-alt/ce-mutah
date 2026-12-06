@@ -1,1 +1,92 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CE.MUTAH</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#080d18;color:white}
+header{background:#0b1220;padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #172b4d;position:sticky;top:0;z-index:10}
+.logo{color:#2684ff;font-size:27px;font-weight:bold;direction:ltr}
+nav a{color:#ddd;text-decoration:none;margin:0 10px;font-size:14px}
+nav a:hover{color:#2684ff}
+.hero{min-height:480px;padding:100px 8%;text-align:center;background:linear-gradient(135deg,#080d18,#10284c,#080d18)}
+.hero h1{font-size:48px;color:#328cff;direction:ltr;margin-bottom:20px}
+.hero h2{font-size:25px;margin-bottom:20px}
+.hero p{color:#b8c5d9;line-height:2;max-width:650px;margin:auto}
+.btn{display:inline-block;margin-top:30px;padding:13px 28px;background:#1769d2;color:white;text-decoration:none;border-radius:8px;font-weight:bold}
+section{padding:65px 8%}
+.section-title{text-align:center;font-size:30px;color:#328cff;margin-bottom:35px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#101b2d;border:1px solid #1b3458;padding:30px 22px;border-radius:13px;text-align:center;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:#328cff}
+.card .icon{font-size:38px;margin-bottom:15px}
+.card h3{color:#58a1ff;margin-bottom:13px}
+.card p{color:#b4c0d0;line-height:1.8;font-size:14px}
+.card a{display:inline-block;color:#65aaff;margin-top:18px;text-decoration:none}
+.about{background:#0c1423;text-align:center}
+.about p{max-width:750px;margin:auto;line-height:2.2;color:#c1cede}
+footer{background:#060a12;text-align:center;padding:30px 15px;border-top:1px solid #172b4d;color:#899bb4;line-height:2}
+footer strong{color:#328cff}
+@media(max-width:700px){
+header{flex-direction:column;gap:18px}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+nav a{margin:0}
+.hero h1{font-size:36px}
+.hero h2{font-size:21px}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">CE.MUTAH</div>
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#materials">المواد</a>
+<a href="#news">الأخبار</a>
+<a href="#team">الفريق</a>
+<a href="#projects">المشاريع</a>
+<a href="#challenges">التحديات</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<h1>CE.MUTAH</h1>
+<h2>مجتمع طلاب هندسة الحاسوب</h2>
+<p>
+مجتمع طلابي يهدف إلى تطوير المعرفة والمهارات التقنية،
+ومشاركة الملخصات والمواد التعليمية والمشاريع،
+وبناء بيئة تعليمية متميزة لطلاب هندسة الحاسوب في جامعة مؤتة.
+</p>
+<a class="btn" href="#materials">اكتشف الموقع</a>
+</div>
+
+<section id="materials">
+<h2 class="section-title">📚 المواد والملخصات</h2>
+<div class="cards">
+<div class="card">
+<div class="icon">💻</div>
+<h3>Programming</h3>
+<p>مواد البرمجة والملخصات التعليمية.</p>
+<a href="#">استكشف المواد ←</a>
+</div>
+<div class="card">
+<div class="icon">⚡</div>
+<h3>Circuit 1</h3>
+<p>ملخصات وشروحات الدوائر الكهربائية.</p>
+<a href="#">استكشف المواد ←</a>
+</div>
+<div class="card">
+<div class="icon">📐</div>
+<h3>Mathematics</h3>
+<p>مواد الرياضيات والمسائل الهندسية.</p>
+<a href="#">استكشف المواد ←</a>
+</div>
+</div>
+</section>
+</body>
+</html>
+
